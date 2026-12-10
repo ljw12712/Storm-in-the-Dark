@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://didyqase368se"]
+
+[ext_resource type="Script" uid="uid://0kqspqtp3egv" path="res://Scripts/crank.gd" id="1_tkptf"]
+[ext_resource type="Texture2D" uid="uid://cebg0tlersynt" path="res://Assets/crank_1.png" id="1_wditd"]
+[ext_resource type="Texture2D" uid="uid://c3ckdvbovfl3v" path="res://Assets/crank_2.png" id="2_tkptf"]
+
+[node name="Crank" type="Node2D" unique_id=954810158]
+script = ExtResource("1_tkptf")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=95174368]
+texture_filter = 1
+texture = ExtResource("1_wditd")
+
+[node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1840999016]
+texture_filter = 1
+texture = ExtResource("2_tkptf")
+
+[node name="Marker2D" type="Marker2D" parent="Sprite2D2" unique_id=1291634930]
+
+[node name="Marker2D2" type="Marker2D" parent="Sprite2D2" unique_id=22067230]
+position = Vector2(0, -4)
+
+[node name="default" type="Marker2D" parent="." unique_id=2132810336]
+position = Vector2(5, 5)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1486857866]
+zoom = Vector2(10.46, 10.46)

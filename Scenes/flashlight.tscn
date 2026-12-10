@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://dmgbtqajtpfql"]
+
+[ext_resource type="Texture2D" uid="uid://bxydnl1xsa1wc" path="res://Assets/flashlight.png" id="1_5higp"]
+[ext_resource type="Script" uid="uid://du1b03l44s4sw" path="res://Scripts/flashlight.gd" id="1_ocaxa"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_x32u1"]
+radius = 9.0
+height = 42.0
+
+[node name="Flashlight" type="Area2D" unique_id=1026624326]
+script = ExtResource("1_ocaxa")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=167827098]
+texture_filter = 1
+position = Vector2(20.75, 20.75)
+scale = Vector2(3.7666667, 3.7666667)
+texture = ExtResource("1_5higp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=534740095]
+position = Vector2(21, 16)
+shape = SubResource("CapsuleShape2D_x32u1")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

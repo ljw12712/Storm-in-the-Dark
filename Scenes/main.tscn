@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dl1iscwvpx3wx"]
+
+[ext_resource type="Script" uid="uid://b14ekljq0odtd" path="res://Scripts/button.gd" id="1_jjgbg"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bo1nx"]
+bg_color = Color(0.05882353, 0.05882353, 0.05882353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_kry3j"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8gbba"]
+bg_color = Color(0.05882353, 0.05882353, 0.05882353, 1)
+
+[node name="Main" type="Node2D" unique_id=2051164691]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1948350052]
+offset_right = 1151.0
+offset_bottom = 649.0
+color = Color(0.06053035, 0.06053035, 0.060530342, 1)
+
+[node name="Label" type="Label" parent="." unique_id=829512439]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 232.0
+offset_top = 137.0
+offset_right = 908.0
+offset_bottom = 278.0
+grow_horizontal = 0
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.015020597, 0.014722908, 0.5784585, 1)
+theme_override_font_sizes/font_size = 79
+text = "Storm in the Dark"
+
+[node name="Button" type="Button" parent="." unique_id=521637259]
+offset_left = 469.0
+offset_top = 335.0
+offset_right = 671.0
+offset_bottom = 467.0
+theme_override_colors/font_color = Color(0.090561695, 0.11497945, 0.25378752, 1)
+theme_override_colors/font_pressed_color = Color(0.136585, 0.20283064, 0.6572215, 1)
+theme_override_colors/font_hover_color = Color(0.11849625, 0.124731444, 0.37317443, 1)
+theme_override_font_sizes/font_size = 90
+theme_override_styles/normal = SubResource("StyleBoxFlat_bo1nx")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_kry3j")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8gbba")
+text = "Play"
+script = ExtResource("1_jjgbg")
+
+[connection signal="pressed" from="Button" to="Button" method="_on_pressed"]

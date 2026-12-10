@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://dgbsb0dgjmdj1"]
+
+[ext_resource type="Script" uid="uid://dcfua77ek5tq5" path="res://Scripts/dead.gd" id="1_6bsmv"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dyg6n"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_u07m2"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_suh7q"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="Dead" type="Node2D" unique_id=1729011222]
+script = ExtResource("1_6bsmv")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=993103896]
+offset_right = 1395.0
+offset_bottom = 790.0
+color = Color(0, 0, 0, 1)
+
+[node name="Label" type="Label" parent="ColorRect" unique_id=621264144]
+layout_mode = 0
+offset_left = 155.0
+offset_top = 203.0
+offset_right = 1298.0
+offset_bottom = 477.0
+theme_override_font_sizes/font_size = 201
+text = "You Died"
+
+[node name="Restart Button" type="Button" parent="." unique_id=418898213]
+offset_left = 393.0
+offset_top = 464.0
+offset_right = 778.0
+offset_bottom = 615.0
+theme_override_colors/font_color = Color(0.07500576, 0.10962237, 0.34444043, 1)
+theme_override_colors/font_focus_color = Color(0.2719757, 0.25092143, 0.71524215, 1)
+theme_override_font_sizes/font_size = 83
+theme_override_styles/normal = SubResource("StyleBoxFlat_dyg6n")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_u07m2")
+theme_override_styles/hover = SubResource("StyleBoxFlat_suh7q")
+text = "Restart"
+
+[connection signal="pressed" from="Restart Button" to="." method="_on_restart_button_pressed"]

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://hmqmt31j6voj"]
+
+[ext_resource type="Script" uid="uid://b6pw2d7o1no7s" path="res://Scripts/player.gd" id="1_cvnsp"]
+[ext_resource type="Texture2D" uid="uid://hlijfejpurhm" path="res://Assets/player.png" id="1_v0iea"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_dyg6n"]
+radius = 87.0
+height = 272.0
+
+[node name="Player" type="CharacterBody2D" unique_id=1099862875]
+script = ExtResource("1_cvnsp")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=2144539257]
+texture_filter = 1
+scale = Vector2(25, 25)
+texture = ExtResource("1_v0iea")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1920376700]
+position = Vector2(-1, -50)
+shape = SubResource("CapsuleShape2D_dyg6n")
+
+[node name="Timer" type="Timer" parent="." unique_id=629795317]
+wait_time = 3.06
+one_shot = true
+autostart = true
+
+[node name="Timer2" type="Timer" parent="." unique_id=80294497]
+one_shot = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
+[connection signal="timeout" from="Timer2" to="." method="_on_timer_2_timeout"]

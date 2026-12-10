@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://dub678gua3gfb"]
+
+[ext_resource type="Script" uid="uid://d4h8lqqlel00q" path="res://Scripts/back.gd" id="1_5j2cu"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b71xg"]
+bg_color = Color(0.05882353, 0.05882353, 0.05882353, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_5j2cu"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xmt8n"]
+bg_color = Color(0.05882353, 0.05882353, 0.05882353, 1)
+
+[node name="End" type="Node2D" unique_id=1683133006]
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1645571129]
+offset_right = 1151.0
+offset_bottom = 649.0
+color = Color(0.06053035, 0.06053035, 0.060530342, 1)
+
+[node name="Label" type="Label" parent="." unique_id=1329206384]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = 372.0
+offset_top = 246.0
+offset_right = 1048.0
+offset_bottom = 387.0
+grow_horizontal = 0
+size_flags_vertical = 1
+theme_override_colors/font_color = Color(0.015020597, 0.014722908, 0.5784585, 1)
+theme_override_font_sizes/font_size = 79
+text = "You did it!"
+
+[node name="Back" type="Button" parent="." unique_id=808075507]
+offset_left = 331.0
+offset_top = 391.0
+offset_right = 821.0
+offset_bottom = 523.0
+theme_override_colors/font_color = Color(0.090561695, 0.11497945, 0.25378752, 1)
+theme_override_colors/font_pressed_color = Color(0.136585, 0.20283064, 0.6572215, 1)
+theme_override_colors/font_hover_color = Color(0.11849625, 0.124731444, 0.37317443, 1)
+theme_override_font_sizes/font_size = 52
+theme_override_styles/normal = SubResource("StyleBoxFlat_b71xg")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_5j2cu")
+theme_override_styles/hover = SubResource("StyleBoxFlat_xmt8n")
+text = "Main Menu"
+script = ExtResource("1_5j2cu")
+
+[connection signal="pressed" from="Back" to="Back" method="_on_pressed"]
