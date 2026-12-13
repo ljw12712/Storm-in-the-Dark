@@ -1,14 +1,17 @@
 [gd_scene format=3 uid="uid://csrrf38rx6bwa"]
 
 [ext_resource type="PackedScene" uid="uid://hmqmt31j6voj" path="res://Scenes/player.tscn" id="1_mbine"]
+[ext_resource type="Script" uid="uid://duerdocx1aep6" path="res://Scripts/room.gd" id="1_ojh4s"]
 [ext_resource type="PackedScene" uid="uid://wvnwqdbdn0tl" path="res://Scenes/wall.tscn" id="2_lsht4"]
 [ext_resource type="PackedScene" uid="uid://dmgbtqajtpfql" path="res://Scenes/flashlight.tscn" id="3_fr46g"]
 [ext_resource type="PackedScene" uid="uid://butqyjchn7scs" path="res://Scenes/lava.tscn" id="4_6mpvv"]
 [ext_resource type="PackedScene" uid="uid://chpp0g8gx313o" path="res://Scenes/block.tscn" id="5_4gp0m"]
 [ext_resource type="PackedScene" uid="uid://didyqase368se" path="res://Scenes/crank.tscn" id="5_gkney"]
 [ext_resource type="PackedScene" uid="uid://bcp1oypdythsn" path="res://Scenes/end_point.tscn" id="7_phao3"]
+[ext_resource type="AudioStream" uid="uid://cjuqm5btbssut" path="res://Assets/rain.wav" id="9_ilpkg"]
 
 [node name="Room" type="Node2D" unique_id=1081980789]
+script = ExtResource("1_ojh4s")
 
 [node name="Player" parent="." unique_id=1099862875 instance=ExtResource("1_mbine")]
 z_index = 1
@@ -347,3 +350,7 @@ offset_bottom = 79.0
 theme_override_colors/font_color = Color(0.13333334, 0.14117648, 0.35686275, 1)
 theme_override_font_sizes/font_size = 47
 text = "Battery: 100% left"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1279634659]
+stream = ExtResource("9_ilpkg")
+autoplay = true

@@ -34,7 +34,7 @@ func _physics_process(delta: float) -> void:
 		
 		$"../../Player/ColorRect2".color = Color(remap(5, 0, 255, 0, 1), remap(7, 0, 255, 0, 1), remap(39, 0, 255, 0, 1), brightness)
 		$Sprite2D2.rotation = clampf(really_final_angle, -1, 2.3)
-	battery = battery - ((1 - gbrightness) * delta * 70)
+	battery = battery - ((1 - gbrightness) * delta * 40)
 	battery = clamp(battery, 0, 100)
 	if battery <= 0:
 		$"../../Player/ColorRect2".color = Color(remap(5, 0, 255, 0, 1), remap(7, 0, 255, 0, 1), remap(39, 0, 255, 0, 1), 1)

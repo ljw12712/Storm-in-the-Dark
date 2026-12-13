@@ -20,12 +20,12 @@ func _physics_process(delta: float) -> void:
 
 func _on_timer_timeout() -> void:
 	$ColorRect2.visible = false
-	$Timer2.wait_time = randf_range(0.2, 1)
+	$Timer2.wait_time = randf_range(0.5, 1)
 	$Timer2.start()
 
 func _on_timer_2_timeout() -> void:
 	$ColorRect2.visible = true
-	$Timer.wait_time = randf_range(3, 11)
+	$Timer.wait_time = randf_range(1.5, 6)
 	$Timer.start()
 	
 	
